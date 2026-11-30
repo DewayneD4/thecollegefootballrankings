@@ -1,47 +1,47 @@
 rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win_game_points,id
-1,Alabama Crimson Tide,5-0,102.27,,3,2,↑2,"@ #5 Mississippi State Bulldogs, 56-23 (Wk 5)",89.35,333
-2,Notre Dame Fighting Irish,5-0,90.05,,4,2,↑2,"vs #23 Wisconsin Badgers (N), 41-13 (Wk 1)",68.02,87
-3,Texas Longhorns,4-0,88.69,,1,-2,↓2,"vs #11 Ohio State Buckeyes, 24-23 (Wk 2)",58.65,251
-4,Miami Hurricanes,5-0,83.52,,7,3,↑3,"@ #28 Wake Forest Demon Deacons, 33-20 (Wk 3)",65.07,2390
+1,Alabama Crimson Tide,5-0,102.27,13,3,2,↑2,"@ #5 Mississippi State Bulldogs, 56-23 (Wk 5)",89.35,333
+2,Notre Dame Fighting Irish,5-0,90.05,3,4,2,↑2,"vs #23 Wisconsin Badgers (N), 41-13 (Wk 1)",68.02,87
+3,Texas Longhorns,4-0,88.69,5,1,-2,↓2,"vs #11 Ohio State Buckeyes, 24-23 (Wk 2)",58.65,251
+4,Miami Hurricanes,5-0,83.52,4,7,3,↑3,"@ #28 Wake Forest Demon Deacons, 33-20 (Wk 3)",65.07,2390
 5,Mississippi State Bulldogs,4-1,81.15,,5,0,—,"vs #6 Missouri Tigers, 31-24 (Wk 4)",65.36,344
 6,Missouri Tigers,4-1,79.09,,32,26,↑26,"vs #10 Florida Gators, 45-17 (Wk 5)",74.52,142
-7,Georgia Bulldogs,5-0,78.81,,9,2,↑2,"vs #49 Vanderbilt Commodores, 38-14 (Wk 5)",39.03,61
-8,Texas Tech Red Raiders,5-0,77.97,,16,8,↑8,"vs #24 Houston Cougars, 28-26 (Wk 3)",52.6,2641
+7,Georgia Bulldogs,5-0,78.81,1,9,2,↑2,"vs #49 Vanderbilt Commodores, 38-14 (Wk 5)",39.03,61
+8,Texas Tech Red Raiders,5-0,77.97,8,16,8,↑8,"vs #24 Houston Cougars, 28-26 (Wk 3)",52.6,2641
 9,Pittsburgh Panthers,5-0,76.04,,17,8,↑8,"@ #37 Virginia Tech Hokies, 35-33 (Wk 5)",56.43,221
-10,Florida Gators,4-1,75.25,,2,-8,↓8,"vs #18 Ole Miss Rebels, 52-28 (Wk 4)",60.97,57
-11,Ohio State Buckeyes,4-1,74.54,,26,15,↑15,"@ #33 Iowa Hawkeyes, 31-14 (Wk 5)",64.85,194
-12,Indiana Hoosiers,5-0,74.31,,18,6,↑6,"vs #31 Northwestern Wildcats, 29-23 (Wk 4)",38.24,84
+10,Florida Gators,4-1,75.25,18,2,-8,↓8,"vs #18 Ole Miss Rebels, 52-28 (Wk 4)",60.97,57
+11,Ohio State Buckeyes,4-1,74.54,20,26,15,↑15,"@ #33 Iowa Hawkeyes, 31-14 (Wk 5)",64.85,194
+12,Indiana Hoosiers,5-0,74.31,10,18,6,↑6,"vs #31 Northwestern Wildcats, 29-23 (Wk 4)",38.24,84
 13,Oklahoma State Cowboys,3-1,74.0,,6,-7,↓7,"vs #14 Oregon Ducks, 39-31 (Wk 2)",60.31,197
-14,Oregon Ducks,3-1,73.99,,10,-4,↓4,"@ #15 USC Trojans, 41-27 (Wk 4)",78.52,2483
-15,USC Trojans,5-1,73.98,,14,-1,↓1,"vs #40 Fresno State Bulldogs, 39-0 (Wk 1)",42.71,30
-16,UCLA Bruins,4-0,73.0,,8,-8,↓8,"vs #72 Purdue Boilermakers, 52-38 (Wk 3)",29.4,26
+14,Oregon Ducks,3-1,73.99,21,10,-4,↓4,"@ #15 USC Trojans, 41-27 (Wk 4)",78.52,2483
+15,USC Trojans,5-1,73.98,12,14,-1,↓1,"vs #40 Fresno State Bulldogs, 39-0 (Wk 1)",42.71,30
+16,UCLA Bruins,4-0,73.0,15,8,-8,↓8,"vs #72 Purdue Boilermakers, 52-38 (Wk 3)",29.4,26
 17,Nebraska Cornhuskers,5-0,70.93,,23,6,↑6,"@ #69 Michigan State Spartans, 31-13 (Wk 4)",46.66,158
-18,Ole Miss Rebels,3-1,70.85,,11,-7,↓7,"vs #19 LSU Tigers, 32-24 (Wk 3)",59.86,145
+18,Ole Miss Rebels,3-1,70.85,24,11,-7,↓7,"vs #19 LSU Tigers, 32-24 (Wk 3)",59.86,145
 19,LSU Tigers,4-1,70.84,,12,-7,↓7,"vs #41 Texas A&M Aggies, 35-6 (Wk 4)",43.96,99
-20,BYU Cougars,4-0,70.15,,25,5,↑5,"vs #30 Arizona Wildcats, 28-17 (Wk 2)",40.05,252
-21,Tennessee Volunteers,4-1,69.25,,39,18,↑18,"vs #36 Auburn Tigers, 24-14 (Wk 5)",41.06,2633
+20,BYU Cougars,4-0,70.15,9,25,5,↑5,"vs #30 Arizona Wildcats, 28-17 (Wk 2)",40.05,252
+21,Tennessee Volunteers,4-1,69.25,6,39,18,↑18,"vs #36 Auburn Tigers, 24-14 (Wk 5)",41.06,2633
 22,Kentucky Wildcats,4-1,69.17,,29,7,↑7,"@ #41 Texas A&M Aggies, 31-21 (Wk 3)",59.39,96
 23,Wisconsin Badgers,4-1,68.67,,24,1,↑1,"@ #48 Penn State Nittany Lions, 24-20 (Wk 4)",55.76,275
-24,Houston Cougars,4-1,67.24,,41,17,↑17,"vs #46 UCF Knights, 27-17 (Wk 5)",36.5,248
+24,Houston Cougars,4-1,67.24,16,41,17,↑17,"vs #46 UCF Knights, 27-17 (Wk 5)",36.5,248
 25,James Madison Dukes,5-0,67.18,,27,2,↑2,"vs #43 Liberty Flames, 20-13 (Wk 1)",33.57,256
-26,Utah Utes,4-0,66.99,,13,-13,↓13,,,254
+26,Utah Utes,4-0,66.99,2,13,-13,↓13,,,254
 27,North Dakota State Bison,5-0,65.65,,28,1,↑1,,,2449
-28,Wake Forest Demon Deacons,4-1,65.65,,30,2,↑2,,,154
-29,Boise State Broncos,4-1,64.73,,31,2,↑2,,,68
-30,Arizona Wildcats,4-1,64.52,,50,20,↑20,,,12
+28,Wake Forest Demon Deacons,4-1,65.65,7,30,2,↑2,,,154
+29,Boise State Broncos,4-1,64.73,23,31,2,↑2,,,68
+30,Arizona Wildcats,4-1,64.52,14,50,20,↑20,,,12
 31,Northwestern Wildcats,3-1,64.33,,49,18,↑18,,,77
 32,Baylor Bears,4-1,63.08,,46,14,↑14,,,239
-33,Iowa Hawkeyes,4-1,62.99,,15,-18,↓18,,,2294
+33,Iowa Hawkeyes,4-1,62.99,11,15,-18,↓18,,,2294
 34,Minnesota Golden Gophers,4-1,62.86,,42,8,↑8,,,135
 35,Duke Blue Devils,4-0,62.12,,22,-13,↓13,,,150
-36,Auburn Tigers,3-2,61.05,,21,-15,↓15,,,2
+36,Auburn Tigers,3-2,61.05,25,21,-15,↓15,,,2
 37,Virginia Tech Hokies,4-1,61.05,,20,-17,↓17,,,259
 38,SMU Mustangs,4-1,60.12,,48,10,↑10,,,2567
 39,Cincinnati Bearcats,4-1,59.32,,19,-20,↓20,,,2132
 40,Fresno State Bulldogs,4-1,58.36,,53,13,↑13,,,278
 41,Texas A&M Aggies,3-2,58.04,,54,13,↑13,,,245
 42,Memphis Tigers,4-1,56.94,,52,10,↑10,,,235
-43,Liberty Flames,4-1,55.1,,58,15,↑15,,,2335
+43,Liberty Flames,4-1,55.1,22,58,15,↑15,,,2335
 44,Florida State Seminoles,3-2,55.06,,80,36,↑36,,,52
 45,North Texas Mean Green,3-2,55.01,,86,41,↑41,,,249
 46,UCF Knights,3-2,54.96,,37,-9,↓9,,,2116
@@ -57,7 +57,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 56,UTSA Roadrunners,4-1,53.02,,56,0,—,,,2636
 57,Louisiana Ragin' Cajuns,4-1,52.16,,62,5,↑5,,,309
 58,Georgia State Panthers,4-1,52.01,,64,6,↑6,,,2247
-59,Oklahoma Sooners,2-2,51.8,,51,-8,↓8,,,201
+59,Oklahoma Sooners,2-2,51.8,17,51,-8,↓8,,,201
 60,West Virginia Mountaineers,3-2,50.84,,34,-26,↓26,,,277
 61,Florida Atlantic Owls,4-1,49.85,,65,4,↑4,,,2226
 62,Syracuse Orange,2-2,49.39,,95,33,↑33,,,183
@@ -68,7 +68,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 67,Tulsa Golden Hurricane,3-2,49.16,,35,-32,↓32,,,202
 68,North Carolina Tar Heels,2-2,48.8,,55,-13,↓13,,,153
 69,Michigan State Spartans,2-3,48.72,,60,-9,↓9,,,127
-70,Washington Huskies,3-2,48.72,,63,-7,↓7,,,264
+70,Washington Huskies,3-2,48.72,19,63,-7,↓7,,,264
 71,Massachusetts Minutemen,4-1,48.2,,47,-24,↓24,,,113
 72,Purdue Boilermakers,2-3,47.51,,105,33,↑33,,,2509
 73,App State Mountaineers,3-1,47.49,,66,-7,↓7,,,2026

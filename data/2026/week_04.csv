@@ -1,35 +1,35 @@
 rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win_game_points,id
-1,Texas Longhorns,4-0,92.58,,6,5,↑5,"vs #26 Ohio State Buckeyes, 24-23 (Wk 2)",49.49,251
-2,Florida Gators,4-0,90.27,,8,6,↑6,"vs #11 Ole Miss Rebels, 52-28 (Wk 4)",70.66,57
-3,Alabama Crimson Tide,4-0,87.55,,1,-2,↓2,"@ #29 Kentucky Wildcats, 45-17 (Wk 2)",69.02,333
-4,Notre Dame Fighting Irish,4-0,85.99,,5,1,↑1,"vs #24 Wisconsin Badgers (N), 41-13 (Wk 1)",62.54,87
+1,Texas Longhorns,4-0,92.58,5,6,5,↑5,"vs #26 Ohio State Buckeyes, 24-23 (Wk 2)",49.49,251
+2,Florida Gators,4-0,90.27,18,8,6,↑6,"vs #11 Ole Miss Rebels, 52-28 (Wk 4)",70.66,57
+3,Alabama Crimson Tide,4-0,87.55,13,1,-2,↓2,"@ #29 Kentucky Wildcats, 45-17 (Wk 2)",69.02,333
+4,Notre Dame Fighting Irish,4-0,85.99,3,5,1,↑1,"vs #24 Wisconsin Badgers (N), 41-13 (Wk 1)",62.54,87
 5,Mississippi State Bulldogs,4-0,84.29,,4,-1,↓1,"vs #32 Missouri Tigers, 31-24 (Wk 4)",38.85,344
 6,Oklahoma State Cowboys,3-1,79.14,,38,32,↑32,"vs #10 Oregon Ducks, 39-31 (Wk 2)",64.43,197
-7,Miami Hurricanes,4-0,78.42,,7,0,—,"@ #30 Wake Forest Demon Deacons, 33-20 (Wk 3)",63.78,2390
-8,UCLA Bruins,4-0,78.41,,10,2,↑2,"@ #57 Maryland Terrapins, 54-3 (Wk 4)",48.82,26
-9,Georgia Bulldogs,4-0,78.11,,21,12,↑12,"vs #51 Oklahoma Sooners, 41-13 (Wk 4)",41.74,61
-10,Oregon Ducks,3-1,77.25,,44,34,↑34,"@ #14 USC Trojans, 41-27 (Wk 4)",76.93,2483
-11,Ole Miss Rebels,3-1,74.5,,2,-9,↓9,"vs #12 LSU Tigers, 32-24 (Wk 3)",63.92,145
+7,Miami Hurricanes,4-0,78.42,4,7,0,—,"@ #30 Wake Forest Demon Deacons, 33-20 (Wk 3)",63.78,2390
+8,UCLA Bruins,4-0,78.41,15,10,2,↑2,"@ #57 Maryland Terrapins, 54-3 (Wk 4)",48.82,26
+9,Georgia Bulldogs,4-0,78.11,1,21,12,↑12,"vs #51 Oklahoma Sooners, 41-13 (Wk 4)",41.74,61
+10,Oregon Ducks,3-1,77.25,21,44,34,↑34,"@ #14 USC Trojans, 41-27 (Wk 4)",76.93,2483
+11,Ole Miss Rebels,3-1,74.5,24,2,-9,↓9,"vs #12 LSU Tigers, 32-24 (Wk 3)",63.92,145
 12,LSU Tigers,3-1,74.14,,16,4,↑4,"vs #36 Clemson Tigers, 51-10 (Wk 1)",44.65,99
-13,Utah Utes,4-0,72.11,,35,22,↑22,"vs #59 Arkansas Razorbacks, 43-10 (Wk 2)",39.09,254
-14,USC Trojans,4-1,71.87,,3,-11,↓11,"vs #53 Fresno State Bulldogs, 39-0 (Wk 1)",39.23,30
-15,Iowa Hawkeyes,4-0,70.96,,34,19,↑19,"@ #33 Michigan Wolverines, 20-19 (Wk 4)",55.73,2294
-16,Texas Tech Red Raiders,4-0,70.93,,22,6,↑6,"vs #41 Houston Cougars, 28-26 (Wk 3)",35.43,2641
+13,Utah Utes,4-0,72.11,2,35,22,↑22,"vs #59 Arkansas Razorbacks, 43-10 (Wk 2)",39.09,254
+14,USC Trojans,4-1,71.87,12,3,-11,↓11,"vs #53 Fresno State Bulldogs, 39-0 (Wk 1)",39.23,30
+15,Iowa Hawkeyes,4-0,70.96,11,34,19,↑19,"@ #33 Michigan Wolverines, 20-19 (Wk 4)",55.73,2294
+16,Texas Tech Red Raiders,4-0,70.93,8,22,6,↑6,"vs #41 Houston Cougars, 28-26 (Wk 3)",35.43,2641
 17,Pittsburgh Panthers,4-0,69.94,,14,-3,↓3,"vs #37 UCF Knights, 12-7 (Wk 2)",37.19,221
-18,Indiana Hoosiers,4-0,69.21,,31,13,↑13,"vs #49 Northwestern Wildcats, 29-23 (Wk 4)",33.47,84
+18,Indiana Hoosiers,4-0,69.21,10,31,13,↑13,"vs #49 Northwestern Wildcats, 29-23 (Wk 4)",33.47,84
 19,Cincinnati Bearcats,4-0,68.84,,33,14,↑14,"vs #44 Kansas State Wildcats, 31-26 (Wk 4)",35.0,2132
 20,Virginia Tech Hokies,4-0,68.8,,9,-11,↓11,"@ #57 Maryland Terrapins, 35-26 (Wk 3)",41.78,259
-21,Auburn Tigers,3-1,68.47,,27,6,↑6,"vs #43 Vanderbilt Commodores, 21-15 (Wk 4)",35.48,2
+21,Auburn Tigers,3-1,68.47,25,27,6,↑6,"vs #43 Vanderbilt Commodores, 21-15 (Wk 4)",35.48,2
 22,Duke Blue Devils,4-0,68.24,,11,-11,↓11,"@ #69 Illinois Fighting Illini, 31-27 (Wk 2)",38.73,150
 23,Nebraska Cornhuskers,4-0,67.58,,43,20,↑20,"@ #60 Michigan State Spartans, 31-13 (Wk 4)",48.5,158
 24,Wisconsin Badgers,3-1,66.64,,67,43,↑43,"@ #40 Penn State Nittany Lions, 24-20 (Wk 4)",58.45,275
-25,BYU Cougars,3-0,66.12,,15,-10,↓10,"vs #50 Arizona Wildcats, 28-17 (Wk 2)",35.16,252
-26,Ohio State Buckeyes,3-1,65.45,,41,15,↑15,,,194
+25,BYU Cougars,3-0,66.12,9,15,-10,↓10,"vs #50 Arizona Wildcats, 28-17 (Wk 2)",35.16,252
+26,Ohio State Buckeyes,3-1,65.45,20,41,15,↑15,,,194
 27,James Madison Dukes,4-0,64.33,,32,5,↑5,,,256
 28,North Dakota State Bison,4-0,63.65,,19,-9,↓9,,,2449
 29,Kentucky Wildcats,3-1,63.35,,18,-11,↓11,,,96
-30,Wake Forest Demon Deacons,3-1,63.28,,39,9,↑9,,,154
-31,Boise State Broncos,3-1,62.39,,49,18,↑18,,,68
+30,Wake Forest Demon Deacons,3-1,63.28,7,39,9,↑9,,,154
+31,Boise State Broncos,3-1,62.39,23,49,18,↑18,,,68
 32,Missouri Tigers,3-1,62.1,,17,-15,↓15,,,142
 33,Michigan Wolverines,3-1,61.99,,13,-20,↓20,,,130
 34,West Virginia Mountaineers,3-1,61.91,,23,-11,↓11,,,277
@@ -37,9 +37,9 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 36,Clemson Tigers,3-1,61.13,,42,6,↑6,,,228
 37,UCF Knights,3-1,61.08,,46,9,↑9,,,2116
 38,South Florida Bulls,4-0,60.98,,37,-1,↓1,,,58
-39,Tennessee Volunteers,3-1,60.91,,20,-19,↓19,,,2633
+39,Tennessee Volunteers,3-1,60.91,6,20,-19,↓19,,,2633
 40,Penn State Nittany Lions,3-1,60.66,,12,-28,↓28,,,213
-41,Houston Cougars,3-1,59.98,,55,14,↑14,,,248
+41,Houston Cougars,3-1,59.98,16,55,14,↑14,,,248
 42,Minnesota Golden Gophers,3-1,59.16,,64,22,↑22,,,135
 43,Vanderbilt Commodores,3-1,57.74,,26,-17,↓17,,,238
 44,Kansas State Wildcats,3-1,57.17,,30,-14,↓14,,,2306
@@ -48,20 +48,20 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 47,Massachusetts Minutemen,4-0,55.02,,61,14,↑14,,,113
 48,SMU Mustangs,3-1,54.82,,51,3,↑3,,,2567
 49,Northwestern Wildcats,2-1,54.72,,40,-9,↓9,,,77
-50,Arizona Wildcats,3-1,54.6,,65,15,↑15,,,12
-51,Oklahoma Sooners,2-2,54.5,,28,-23,↓23,,,201
+50,Arizona Wildcats,3-1,54.6,14,65,15,↑15,,,12
+51,Oklahoma Sooners,2-2,54.5,17,28,-23,↓23,,,201
 52,Memphis Tigers,3-1,53.96,,58,6,↑6,,,235
 53,Fresno State Bulldogs,3-1,53.81,,56,3,↑3,,,278
 54,Texas A&M Aggies,2-2,53.53,,29,-25,↓25,,,245
 55,North Carolina Tar Heels,2-1,52.67,,53,-2,↓2,,,153
 56,UTSA Roadrunners,3-1,52.61,,72,16,↑16,,,2636
 57,Maryland Terrapins,2-2,52.38,,25,-32,↓32,,,120
-58,Liberty Flames,3-1,51.73,,80,22,↑22,,,2335
+58,Liberty Flames,3-1,51.73,22,80,22,↑22,,,2335
 59,Arkansas Razorbacks,2-2,51.65,,95,36,↑36,,,8
 60,Michigan State Spartans,2-2,51.44,,45,-15,↓15,,,127
 61,New Mexico Lobos,3-1,51.25,,70,9,↑9,,,167
 62,Louisiana Ragin' Cajuns,3-1,50.98,,79,17,↑17,,,309
-63,Washington Huskies,3-1,50.9,,47,-16,↓16,,,264
+63,Washington Huskies,3-1,50.9,19,47,-16,↓16,,,264
 64,Georgia State Panthers,3-1,50.21,,73,9,↑9,,,2247
 65,Florida Atlantic Owls,3-1,49.92,,69,4,↑4,,,2226
 66,App State Mountaineers,3-1,49.38,,48,-18,↓18,,,2026

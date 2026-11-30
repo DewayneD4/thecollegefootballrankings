@@ -1,33 +1,33 @@
 rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win_game_points,id
-1,Georgia Bulldogs,6-0,95.26,,7,6,↑6,"@ #2 Alabama Crimson Tide, 20-17 (Wk 6)",79.02,61
-2,Alabama Crimson Tide,5-1,94.97,,1,-1,↓1,"@ #8 Mississippi State Bulldogs, 56-23 (Wk 5)",84.59,333
-3,Notre Dame Fighting Irish,6-0,91.28,,2,-1,↓1,"vs #31 Wisconsin Badgers (N), 41-13 (Wk 1)",61.36,87
-4,Indiana Hoosiers,6-0,83.6,,12,8,↑8,"@ #28 Nebraska Cornhuskers, 20-17 (Wk 6)",60.57,84
-5,UCLA Bruins,5-0,82.83,,16,11,↑11,"@ #23 Oregon Ducks, 17-15 (Wk 6)",64.79,26
-6,Texas Longhorns,4-1,82.5,,3,-3,↓3,"vs #12 Ohio State Buckeyes, 24-23 (Wk 2)",60.03,251
-7,Miami Hurricanes,5-0,80.3,,4,-3,↓3,"@ #18 Wake Forest Demon Deacons, 33-20 (Wk 3)",72.65,2390
+1,Georgia Bulldogs,6-0,95.26,1,7,6,↑6,"@ #2 Alabama Crimson Tide, 20-17 (Wk 6)",79.02,61
+2,Alabama Crimson Tide,5-1,94.97,13,1,-1,↓1,"@ #8 Mississippi State Bulldogs, 56-23 (Wk 5)",84.59,333
+3,Notre Dame Fighting Irish,6-0,91.28,3,2,-1,↓1,"vs #31 Wisconsin Badgers (N), 41-13 (Wk 1)",61.36,87
+4,Indiana Hoosiers,6-0,83.6,10,12,8,↑8,"@ #28 Nebraska Cornhuskers, 20-17 (Wk 6)",60.57,84
+5,UCLA Bruins,5-0,82.83,15,16,11,↑11,"@ #23 Oregon Ducks, 17-15 (Wk 6)",64.79,26
+6,Texas Longhorns,4-1,82.5,5,3,-3,↓3,"vs #12 Ohio State Buckeyes, 24-23 (Wk 2)",60.03,251
+7,Miami Hurricanes,5-0,80.3,4,4,-3,↓3,"@ #18 Wake Forest Demon Deacons, 33-20 (Wk 3)",72.65,2390
 8,Mississippi State Bulldogs,4-1,77.54,,5,-3,↓3,"vs #10 Missouri Tigers, 31-24 (Wk 4)",64.99,344
-9,Texas Tech Red Raiders,5-0,77.16,,8,-1,↓1,"vs #17 Houston Cougars, 28-26 (Wk 3)",56.91,2641
+9,Texas Tech Red Raiders,5-0,77.16,8,8,-1,↓1,"vs #17 Houston Cougars, 28-26 (Wk 3)",56.91,2641
 10,Missouri Tigers,5-1,77.12,,6,-4,↓4,"vs #24 Florida Gators, 45-17 (Wk 5)",65.58,142
 11,Kentucky Wildcats,5-1,76.76,,22,11,↑11,"vs #30 LSU Tigers, 35-34 (Wk 6)",49.29,96
-12,Ohio State Buckeyes,5-1,76.2,,11,-1,↓1,"@ #26 Iowa Hawkeyes, 31-14 (Wk 5)",68.12,194
-13,USC Trojans,6-1,75.6,,15,2,↑2,"vs #57 Fresno State Bulldogs, 39-0 (Wk 1)",38.55,30
-14,BYU Cougars,5-0,74.28,,20,6,↑6,"vs #27 Arizona Wildcats, 28-17 (Wk 2)",53.42,252
-15,Ole Miss Rebels,4-1,71.45,,18,3,↑3,"vs #30 LSU Tigers, 32-24 (Wk 3)",52.6,145
+12,Ohio State Buckeyes,5-1,76.2,20,11,-1,↓1,"@ #26 Iowa Hawkeyes, 31-14 (Wk 5)",68.12,194
+13,USC Trojans,6-1,75.6,12,15,2,↑2,"vs #57 Fresno State Bulldogs, 39-0 (Wk 1)",38.55,30
+14,BYU Cougars,5-0,74.28,9,20,6,↑6,"vs #27 Arizona Wildcats, 28-17 (Wk 2)",53.42,252
+15,Ole Miss Rebels,4-1,71.45,24,18,3,↑3,"vs #30 LSU Tigers, 32-24 (Wk 3)",52.6,145
 16,Oklahoma State Cowboys,4-1,70.68,,13,-3,↓3,"vs #23 Oregon Ducks, 39-31 (Wk 2)",58.38,197
-17,Houston Cougars,5-1,70.64,,24,7,↑7,"vs #55 Oregon State Beavers, 33-20 (Wk 1)",35.4,248
-18,Wake Forest Demon Deacons,5-1,70.47,,28,10,↑10,"@ #47 Purdue Boilermakers, 38-36 (Wk 2)",39.44,154
-19,Boise State Broncos,5-1,70.19,,29,10,↑10,"vs #34 Memphis Tigers, 38-20 (Wk 2)",41.53,68
-20,Tennessee Volunteers,5-1,69.39,,21,1,↑1,"vs #38 Auburn Tigers, 24-14 (Wk 5)",38.06,2633
+17,Houston Cougars,5-1,70.64,16,24,7,↑7,"vs #55 Oregon State Beavers, 33-20 (Wk 1)",35.4,248
+18,Wake Forest Demon Deacons,5-1,70.47,7,28,10,↑10,"@ #47 Purdue Boilermakers, 38-36 (Wk 2)",39.44,154
+19,Boise State Broncos,5-1,70.19,23,29,10,↑10,"vs #34 Memphis Tigers, 38-20 (Wk 2)",41.53,68
+20,Tennessee Volunteers,5-1,69.39,6,21,1,↑1,"vs #38 Auburn Tigers, 24-14 (Wk 5)",38.06,2633
 21,James Madison Dukes,6-0,69.09,,25,4,↑4,"vs #37 Liberty Flames, 20-13 (Wk 1)",35.03,256
-22,Utah Utes,5-0,68.26,,26,4,↑4,"@ #67 Iowa State Cyclones, 31-17 (Wk 4)",42.43,254
-23,Oregon Ducks,3-2,68.26,,14,-9,↓9,"@ #13 USC Trojans, 41-27 (Wk 4)",79.14,2483
-24,Florida Gators,4-2,67.12,,10,-14,↓14,"vs #15 Ole Miss Rebels, 52-28 (Wk 4)",66.2,57
+22,Utah Utes,5-0,68.26,2,26,4,↑4,"@ #67 Iowa State Cyclones, 31-17 (Wk 4)",42.43,254
+23,Oregon Ducks,3-2,68.26,21,14,-9,↓9,"@ #13 USC Trojans, 41-27 (Wk 4)",79.14,2483
+24,Florida Gators,4-2,67.12,18,10,-14,↓14,"vs #15 Ole Miss Rebels, 52-28 (Wk 4)",66.2,57
 25,Pittsburgh Panthers,5-1,66.96,,9,-16,↓16,"@ #49 Virginia Tech Hokies, 35-33 (Wk 5)",52.91,221
-26,Iowa Hawkeyes,5-1,66.76,,33,7,↑7,,,2294
-27,Arizona Wildcats,5-1,66.65,,30,3,↑3,,,12
+26,Iowa Hawkeyes,5-1,66.76,11,33,7,↑7,,,2294
+27,Arizona Wildcats,5-1,66.65,14,30,3,↑3,,,12
 28,Nebraska Cornhuskers,5-1,66.02,,17,-11,↓11,,,158
-29,Oklahoma Sooners,3-2,64.76,,59,30,↑30,,,201
+29,Oklahoma Sooners,3-2,64.76,17,59,30,↑30,,,201
 30,LSU Tigers,4-2,63.82,,19,-11,↓11,,,99
 31,Wisconsin Badgers,4-1,63.51,,23,-8,↓8,,,275
 32,Northwestern Wildcats,4-1,62.35,,31,-1,↓1,,,77
@@ -35,8 +35,8 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 34,Memphis Tigers,5-1,60.89,,42,8,↑8,,,235
 35,Baylor Bears,4-1,60.62,,32,-3,↓3,,,239
 36,UTSA Roadrunners,5-1,58.6,,56,20,↑20,,,2636
-37,Liberty Flames,5-1,57.62,,43,6,↑6,,,2335
-38,Auburn Tigers,3-2,57.48,,36,-2,↓2,,,2
+37,Liberty Flames,5-1,57.62,22,43,6,↑6,,,2335
+38,Auburn Tigers,3-2,57.48,25,36,-2,↓2,,,2
 39,South Carolina Gamecocks,3-3,57.44,,80,41,↑41,,,2579
 40,Clemson Tigers,3-2,57.22,,47,7,↑7,,,228
 41,North Carolina Tar Heels,3-2,57.21,,68,27,↑27,,,153
@@ -80,7 +80,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 79,Jacksonville State Gamecocks,4-2,44.31,,87,8,↑8,,,55
 80,Florida State Seminoles,3-3,44.23,,44,-36,↓36,,,52
 81,Louisiana Ragin' Cajuns,4-2,44.21,,57,-24,↓24,,,309
-82,Washington Huskies,3-3,43.86,,70,-12,↓12,,,264
+82,Washington Huskies,3-3,43.86,19,70,-12,↓12,,,264
 83,App State Mountaineers,3-2,43.58,,73,-10,↓10,,,2026
 84,West Virginia Mountaineers,3-3,43.38,,60,-24,↓24,,,277
 85,UAB Blazers,3-3,43.08,,91,6,↑6,,,5
