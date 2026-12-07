@@ -1,0 +1,139 @@
+rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win_game_points,id
+1,Georgia Bulldogs,12-1,108.48,1,1,0,—,"vs #5 Texas Longhorns (N), 34-17 (Wk 14)",80.83,61
+2,Utah Utes,13-0,96.81,2,4,2,↑2,"vs #11 Texas Tech Red Raiders (N), 34-33 (Wk 14)",64.12,254
+3,Notre Dame Fighting Irish,11-1,90.35,3,3,0,—,"vs #9 Miami Hurricanes, 31-24 (Wk 10)",66.95,87
+4,Wake Forest Demon Deacons,12-1,88.77,4,9,5,↑5,"vs #9 Miami Hurricanes (N), 34-31 (Wk 14)",67.99,154
+5,Texas Longhorns,10-3,88.26,5,2,-3,↓3,"@ #6 Tennessee Volunteers, 20-17 (Wk 4)",74.03,251
+6,Tennessee Volunteers,10-2,84.74,7,5,-1,↓1,"vs #15 Alabama Crimson Tide, 26-10 (Wk 7)",68.82,2633
+7,Indiana Hoosiers,11-2,83.94,8,10,3,↑3,"vs #10 USC Trojans, 27-13 (Wk 11)",68.58,84
+8,Oklahoma Sooners,8-4,79.92,17,7,-1,↓1,"vs #5 Texas Longhorns (N), 27-24 (Wk 6)",71.2,201
+9,Miami Hurricanes,11-2,79.01,6,6,-3,↓3,"@ #4 Wake Forest Demon Deacons, 33-20 (Wk 3)",81.99,2390
+10,USC Trojans,9-3,78.25,12,11,1,↑1,"@ #16 UCLA Bruins, 45-10 (Wk 13)",78.87,30
+11,Texas Tech Red Raiders,11-2,77.4,9,8,-3,↓3,"vs #24 Houston Cougars, 28-26 (Wk 3)",52.87,2641
+12,Iowa Hawkeyes,10-2,76.48,11,13,1,↑1,"@ #18 Washington Huskies, 41-24 (Wk 6)",68.02,2294
+13,Florida Gators,8-4,75.48,18,14,1,↑1,"@ #5 Texas Longhorns, 27-24 (Wk 7)",76.61,57
+14,BYU Cougars,10-2,74.96,10,15,1,↑1,"vs #3 Notre Dame Fighting Irish, 28-24 (Wk 7)",67.91,252
+15,Alabama Crimson Tide,9-3,74.5,13,16,1,↑1,"@ #20 Kentucky Wildcats, 45-17 (Wk 2)",73.34,333
+16,UCLA Bruins,10-3,74.38,15,12,-4,↓4,"@ #19 Oregon Ducks, 17-15 (Wk 6)",66.72,26
+17,Ole Miss Rebels,8-4,73.67,24,17,0,—,"vs #23 Auburn Tigers, 45-15 (Wk 9)",64.86,145
+18,Washington Huskies,8-4,71.79,19,19,1,↑1,"vs #7 Indiana Hoosiers, 27-24 (Wk 12)",63.92,264
+19,Oregon Ducks,8-4,71.78,20,20,1,↑1,"@ #10 USC Trojans, 41-27 (Wk 4)",79.14,2483
+20,Kentucky Wildcats,8-4,70.77,,18,-2,↓2,"@ #8 Oklahoma Sooners, 21-13 (Wk 7)",72.04,96
+21,New Mexico Lobos,11-2,68.31,25,25,4,↑4,"vs #34 North Dakota State Bison, 21-16 (Wk 8)",36.73,167
+22,Ohio State Buckeyes,8-4,67.98,22,21,-1,↓1,"@ #7 Indiana Hoosiers, 19-15 (Wk 7)",73.64,194
+23,Auburn Tigers,8-4,67.45,23,22,-1,↓1,"@ #1 Georgia Bulldogs, 27-24 (Wk 7)",79.29,2
+24,Houston Cougars,9-3,67.42,16,24,0,—,"vs #36 Oklahoma State Cowboys, 35-32 (Wk 7)",36.18,248
+25,Boise State Broncos,11-2,63.93,21,28,3,↑3,"vs #45 Memphis Tigers, 38-20 (Wk 2)",38.68,68
+26,LSU Tigers,7-5,63.41,,26,0,—,,,99
+27,Clemson Tigers,8-4,63.08,,27,0,—,,,228
+28,Wisconsin Badgers,8-4,62.1,,29,1,↑1,,,275
+29,Arizona Wildcats,9-3,62.04,14,31,2,↑2,,,12
+30,Missouri Tigers,7-5,61.79,,30,0,—,,,142
+31,UTSA Roadrunners,11-2,61.1,,33,2,↑2,,,2636
+32,Toledo Rockets,11-2,60.34,,36,4,↑4,,,2649
+33,James Madison Dukes,9-3,59.82,,34,1,↑1,,,256
+34,North Dakota State Bison,10-3,59.65,,32,-2,↓2,,,2449
+35,Liberty Flames,11-2,59.03,,23,-12,↓12,,,2335
+36,Oklahoma State Cowboys,8-4,57.86,,35,-1,↓1,,,197
+37,Jacksonville State Gamecocks,10-3,57.15,,49,12,↑12,,,55
+38,Air Force Falcons,9-3,57.08,,38,0,—,,,2005
+39,South Carolina Gamecocks,6-6,56.74,,37,-2,↓2,,,2579
+40,Georgia Southern Eagles,9-4,55.81,,50,10,↑10,,,290
+41,Louisville Cardinals,8-4,55.71,,39,-2,↓2,,,97
+42,Northwestern Wildcats,7-5,55.08,,41,-1,↓1,,,77
+43,Duke Blue Devils,7-5,53.85,,42,-1,↓1,,,150
+44,Nebraska Cornhuskers,7-5,52.15,,45,1,↑1,,,158
+45,Memphis Tigers,8-4,52.1,,46,1,↑1,,,235
+46,Baylor Bears,6-6,51.54,,48,2,↑2,,,239
+47,Penn State Nittany Lions,7-5,51.34,,47,0,—,,,213
+48,Minnesota Golden Gophers,6-6,50.47,,51,3,↑3,,,135
+49,Michigan Wolverines,6-6,50.46,,52,3,↑3,,,130
+50,Louisiana Ragin' Cajuns,9-3,50.42,,56,6,↑6,,,309
+51,Stanford Cardinal,7-5,50.08,,53,2,↑2,,,24
+52,SMU Mustangs,7-5,50.07,,54,2,↑2,,,2567
+53,Miami (OH) RedHawks,8-4,49.93,,55,2,↑2,,,193
+54,Buffalo Bulls,9-4,48.6,,40,-14,↓14,,,2084
+55,Florida Atlantic Owls,8-4,48.35,,60,5,↑5,,,2226
+56,UNLV Rebels,8-4,48.19,,61,5,↑5,,,2439
+57,Virginia Cavaliers,7-5,47.92,,57,0,—,,,258
+58,Texas State Bobcats,7-5,47.58,,67,9,↑9,,,326
+59,North Carolina Tar Heels,6-6,47.53,,58,-1,↓1,,,153
+60,Louisiana Tech Bulldogs,9-4,47.52,,44,-16,↓16,,,2348
+61,UConn Huskies,7-5,47.17,,59,-2,↓2,,,41
+62,Arizona State Sun Devils,6-6,47.0,,62,0,—,,,9
+63,Pittsburgh Panthers,6-6,46.14,,63,0,—,,,221
+64,North Texas Mean Green,8-5,45.77,,43,-21,↓21,,,249
+65,UCF Knights,6-6,45.76,,64,-1,↓1,,,2116
+66,Iowa State Cyclones,6-6,45.75,,65,-1,↓1,,,66
+67,Cincinnati Bearcats,6-6,45.74,,66,-1,↓1,,,2132
+68,Illinois Fighting Illini,6-6,44.35,,68,0,—,,,356
+69,Oregon State Beavers,7-5,43.86,,69,0,—,,,204
+70,Texas A&M Aggies,4-8,43.38,,70,0,—,,,245
+71,App State Mountaineers,7-5,43.04,,71,0,—,,,2026
+72,East Carolina Pirates,7-5,42.93,,72,0,—,,,151
+73,South Florida Bulls,7-5,42.92,,73,0,—,,,58
+74,Western Michigan Broncos,8-4,42.87,,79,5,↑5,,,2711
+75,Marshall Thundering Herd,7-5,42.69,,74,-1,↓1,,,276
+76,Mississippi State Bulldogs,5-7,41.19,,75,-1,↓1,,,344
+77,Army Black Knights,6-5,41.0,,76,-1,↓1,,,349
+78,Tulsa Golden Hurricane,7-5,40.99,,77,-1,↓1,,,202
+79,South Alabama Jaguars,7-5,40.72,,78,-1,↓1,,,6
+80,Wyoming Cowboys,7-5,40.5,,82,2,↑2,,,2751
+81,West Virginia Mountaineers,5-7,40.37,,80,-1,↓1,,,277
+82,TCU Horned Frogs,5-7,40.36,,81,-1,↓1,,,2628
+83,Ohio Bobcats,8-4,40.15,,83,0,—,,,195
+84,Middle Tennessee Blue Raiders,7-5,39.56,,84,0,—,,,2393
+85,Kennesaw State Owls,6-6,38.1,,86,1,↑1,,,338
+86,Arkansas Razorbacks,4-8,37.33,,87,1,↑1,,,8
+87,Virginia Tech Hokies,6-6,36.68,,88,1,↑1,,,259
+88,Boston College Eagles,5-7,36.67,,89,1,↑1,,,103
+89,Vanderbilt Commodores,4-8,36.32,,92,3,↑3,,,238
+90,Florida State Seminoles,5-7,36.29,,90,0,—,,,52
+91,Syracuse Orange,5-7,36.02,,91,0,—,,,183
+92,Michigan State Spartans,4-8,35.92,,93,1,↑1,,,127
+93,Maryland Terrapins,4-8,35.49,,94,1,↑1,,,120
+94,Colorado Buffaloes,5-7,35.21,,95,1,↑1,,,38
+95,UAB Blazers,6-6,34.7,,96,1,↑1,,,5
+96,Navy Midshipmen,5-6,34.25,,97,1,↑1,,,2426
+97,San Diego State Aztecs,6-7,33.49,,85,-12,↓12,,,21
+98,Fresno State Bulldogs,6-6,33.1,,99,1,↑1,,,278
+99,NC State Wolfpack,5-7,32.58,,98,-1,↓1,,,152
+100,Delaware Blue Hens,6-6,31.77,,102,2,↑2,,,48
+101,Tulane Green Wave,6-6,31.42,,100,-1,↓1,,,2655
+102,Central Michigan Chippewas,6-6,31.27,,101,-1,↓1,,,2117
+103,Nevada Wolf Pack,5-7,31.2,,105,2,↑2,,,2440
+104,Massachusetts Minutemen,6-6,31.18,,103,-1,↓1,,,113
+105,Arkansas State Red Wolves,5-7,30.88,,104,-1,↓1,,,2032
+106,Purdue Boilermakers,3-9,28.54,,107,1,↑1,,,2509
+107,Utah State Aggies,5-7,28.46,,106,-1,↓1,,,328
+108,Kansas State Wildcats,4-8,27.79,,108,0,—,,,2306
+109,Kansas Jayhawks,4-8,27.78,,109,0,—,,,2305
+110,Georgia State Panthers,5-7,27.03,,110,0,—,,,2247
+111,Florida International Panthers,5-7,24.17,,111,0,—,,,2229
+112,San José State Spartans,5-8,23.91,,112,0,—,,,23
+113,Eastern Michigan Eagles,5-7,23.54,,113,0,—,,,2199
+114,California Golden Bears,4-8,22.98,,114,0,—,,,25
+115,Troy Trojans,4-8,21.59,,115,0,—,,,2653
+116,Rutgers Scarlet Knights,3-9,21.49,,116,0,—,,,164
+117,Southern Miss Golden Eagles,4-8,21.31,,117,0,—,,,2572
+118,Western Kentucky Hilltoppers,4-8,21.22,,118,0,—,,,98
+119,Georgia Tech Yellow Jackets,3-9,20.4,,119,0,—,,,59
+120,Coastal Carolina Chanticleers,4-8,19.25,,120,0,—,,,324
+121,Hawai'i Rainbow Warriors,4-8,19.08,,121,0,—,,,62
+122,Missouri State Bears,4-8,18.54,,122,0,—,,,2623
+123,Temple Owls,3-9,17.52,,123,0,—,,,218
+124,Washington State Cougars,3-9,16.97,,124,0,—,,,265
+125,Bowling Green Falcons,3-9,14.33,,125,0,—,,,189
+126,Colorado State Rams,3-9,13.64,,126,0,—,,,36
+127,Ball State Cardinals,3-9,13.56,,128,1,↑1,,,2050
+128,Old Dominion Monarchs,3-9,13.46,,127,-1,↓1,,,295
+129,Kent State Golden Flashes,3-9,13.32,,129,0,—,,,2309
+130,New Mexico State Aggies,3-9,12.04,,130,0,—,,,166
+131,UL Monroe Warhawks,2-10,7.42,,131,0,—,,,2433
+132,Rice Owls,2-10,6.27,,132,0,—,,,242
+133,Akron Zips,2-10,5.1,,133,0,—,,,2006
+134,Northern Illinois Huskies,1-11,5.07,,134,0,—,,,2459
+135,Sacramento State Hornets,2-10,4.41,,135,0,—,,,16
+136,Sam Houston Bearkats,1-11,3.01,,136,0,—,,,2534
+137,Charlotte 49ers,1-11,1.52,,137,0,—,,,2429
+138,UTEP Miners,1-11,0.48,,138,0,—,,,2638
