@@ -16,8 +16,8 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 15,Indiana Hoosiers,6-1,75.84,8,4,-11,↓11,"vs #31 Northwestern Wildcats, 29-23 (Wk 4)",38.02,84
 16,LSU Tigers,5-2,74.36,,30,14,↑14,"vs #20 Mississippi State Bulldogs, 31-0 (Wk 7)",61.77,99
 17,Wake Forest Demon Deacons,6-1,74.04,4,18,1,↑1,"@ #51 Louisville Cardinals, 30-27 (Wk 4)",53.77,154
-18,USC Trojans,6-1,72.95,12,13,-5,↓5,"vs #58 Washington Huskies, 25-21 (Wk 5)",29.97,30
-19,James Madison Dukes,7-0,72.45,,21,2,↑2,"vs #42 Liberty Flames, 20-13 (Wk 1)",33.76,256
+18,USC Trojans,6-1,72.94,12,13,-5,↓5,"vs #58 Washington Huskies, 25-21 (Wk 5)",29.97,30
+19,James Madison Dukes,7-0,72.46,,21,2,↑2,"vs #42 Liberty Flames, 20-13 (Wk 1)",33.76,256
 20,Mississippi State Bulldogs,4-2,70.65,,8,-12,↓12,"vs #21 Missouri Tigers, 31-24 (Wk 4)",57.87,344
 21,Missouri Tigers,5-2,70.64,,10,-11,↓11,"vs #10 Florida Gators, 45-17 (Wk 5)",76.27,142
 22,Oklahoma State Cowboys,4-2,70.2,,16,-6,↓6,"vs #23 Oregon Ducks, 39-31 (Wk 2)",56.77,197
@@ -73,7 +73,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 72,Illinois Fighting Illini,3-3,45.94,,72,0,—,,,356
 73,Miami (OH) RedHawks,4-3,45.48,,75,2,↑2,,,193
 74,Florida Atlantic Owls,4-2,45.34,,56,-18,↓18,,,2226
-75,Boston College Eagles,3-3,45.25,,102,27,↑27,,,103
+75,Boston College Eagles,3-3,45.26,,102,27,↑27,,,103
 76,App State Mountaineers,4-2,45.14,,83,7,↑7,,,2026
 77,Georgia State Panthers,4-2,45.1,,58,-19,↓19,,,2247
 78,Purdue Boilermakers,3-4,44.69,,47,-31,↓31,,,2509
@@ -86,7 +86,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 85,UConn Huskies,3-3,42.49,,76,-9,↓9,,,41
 86,NC State Wolfpack,3-3,42.49,,63,-23,↓23,,,152
 87,Arizona State Sun Devils,3-3,42.44,,70,-17,↓17,,,9
-88,Wyoming Cowboys,4-3,42.21,,93,5,↑5,,,2751
+88,Wyoming Cowboys,4-3,42.2,,93,5,↑5,,,2751
 89,UAB Blazers,4-3,41.99,,85,-4,↓4,,,5
 90,Tulane Green Wave,3-3,41.01,,106,16,↑16,,,2655
 91,California Golden Bears,3-4,40.9,,73,-18,↓18,,,25
@@ -110,7 +110,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 109,Georgia Tech Yellow Jackets,2-4,33.01,,103,-6,↓6,,,59
 110,San Diego State Aztecs,3-4,32.07,,119,9,↑9,,,21
 111,Arkansas State Red Wolves,3-4,32.05,,118,7,↑7,,,2032
-112,Navy Midshipmen,2-4,31.9,,86,-26,↓26,,,2426
+112,Navy Midshipmen,2-4,31.89,,86,-26,↓26,,,2426
 113,New Mexico State Aggies,2-4,30.5,,121,8,↑8,,,166
 114,Nevada Wolf Pack,2-4,30.49,,114,0,—,,,2440
 115,Western Kentucky Hilltoppers,3-4,30.48,,124,9,↑9,,,98

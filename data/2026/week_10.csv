@@ -31,7 +31,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 30,Oklahoma State Cowboys,6-3,62.34,,23,-7,↓7,,,197
 31,Arizona Wildcats,7-2,62.09,14,27,-4,↓4,,,12
 32,Auburn Tigers,5-4,60.99,23,38,6,↑6,,,2
-33,Wisconsin Badgers,6-3,60.91,,37,4,↑4,,,275
+33,Wisconsin Badgers,6-3,60.9,,37,4,↑4,,,275
 34,Pittsburgh Panthers,6-3,60.05,,36,2,↑2,,,221
 35,North Dakota State Bison,7-2,59.67,,39,4,↑4,,,2449
 36,SMU Mustangs,7-2,59.12,,54,18,↑18,,,2567
@@ -46,7 +46,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 45,Louisville Cardinals,6-3,56.79,,44,-1,↓1,,,97
 46,Minnesota Golden Gophers,5-4,56.52,,29,-17,↓17,,,135
 47,Memphis Tigers,7-2,56.28,,40,-7,↓7,,,235
-48,Air Force Falcons,7-2,54.83,,53,5,↑5,,,2005
+48,Air Force Falcons,7-2,54.84,,53,5,↑5,,,2005
 49,UTSA Roadrunners,7-2,54.55,,32,-17,↓17,,,2636
 50,Ohio Bobcats,7-2,52.96,,61,11,↑11,,,195
 51,Jacksonville State Gamecocks,7-2,52.95,,62,11,↑11,,,55
@@ -61,7 +61,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 60,Penn State Nittany Lions,5-4,49.55,,64,4,↑4,,,213
 61,Washington Huskies,5-4,48.79,19,48,-13,↓13,,,264
 62,Texas A&M Aggies,4-5,48.04,,60,-2,↓2,,,245
-63,South Florida Bulls,6-3,47.73,,56,-7,↓7,,,58
+63,South Florida Bulls,6-3,47.74,,56,-7,↓7,,,58
 64,Arizona State Sun Devils,5-4,47.69,,67,3,↑3,,,9
 65,Nebraska Cornhuskers,5-4,47.19,,59,-6,↓6,,,158
 66,Louisiana Ragin' Cajuns,6-3,47.05,,68,2,↑2,,,309
@@ -72,7 +72,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 71,Texas State Bobcats,5-4,45.06,,85,14,↑14,,,326
 72,Florida State Seminoles,4-5,45.03,,84,12,↑12,,,52
 73,Florida Atlantic Owls,6-3,43.84,,88,15,↑15,,,2226
-74,Army Black Knights,5-4,43.43,,66,-8,↓8,,,349
+74,Army Black Knights,5-4,43.44,,66,-8,↓8,,,349
 75,Georgia State Panthers,5-4,43.39,,100,25,↑25,,,2247
 76,Virginia Cavaliers,4-5,43.02,,99,23,↑23,,,258
 77,Syracuse Orange,4-5,43.01,,45,-32,↓32,,,183
@@ -126,7 +126,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 125,Colorado State Rams,3-6,22.77,,114,-11,↓11,,,36
 126,Old Dominion Monarchs,3-7,21.39,,128,2,↑2,,,295
 127,Georgia Tech Yellow Jackets,2-7,19.71,,122,-5,↓5,,,59
-128,Temple Owls,2-7,19.64,,124,-4,↓4,,,218
+128,Temple Owls,2-7,19.63,,124,-4,↓4,,,218
 129,UL Monroe Warhawks,2-7,17.46,,130,1,↑1,,,2433
 130,Bowling Green Falcons,2-7,15.55,,129,-1,↓1,,,189
 131,Washington State Cougars,1-8,11.61,,136,5,↑5,,,265

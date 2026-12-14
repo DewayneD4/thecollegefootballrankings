@@ -31,13 +31,13 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 30,Arizona Wildcats,7-3,60.76,14,31,1,↑1,,,12
 31,New Mexico Lobos,8-2,60.54,25,24,-7,↓7,,,167
 32,North Dakota State Bison,8-2,60.53,,35,3,↑3,,,2449
-33,Louisiana Tech Bulldogs,8-2,59.51,,37,4,↑4,,,2348
+33,Louisiana Tech Bulldogs,8-2,59.52,,37,4,↑4,,,2348
 34,Memphis Tigers,8-2,59.43,,47,13,↑13,,,235
 35,Air Force Falcons,8-2,57.98,,48,13,↑13,,,2005
 36,UTSA Roadrunners,8-2,57.55,,49,13,↑13,,,2636
 37,Pittsburgh Panthers,6-4,57.43,,34,-3,↓3,,,221
 38,Wisconsin Badgers,6-4,56.68,,33,-5,↓5,,,275
-39,James Madison Dukes,8-3,56.41,,28,-11,↓11,,,256
+39,James Madison Dukes,8-3,56.42,,28,-11,↓11,,,256
 40,Illinois Fighting Illini,6-4,56.4,,38,-2,↓2,,,356
 41,Oklahoma State Cowboys,6-4,56.36,,30,-11,↓11,,,197
 42,Clemson Tigers,6-4,55.92,,43,1,↑1,,,228
@@ -70,8 +70,8 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 69,App State Mountaineers,6-4,46.02,,78,9,↑9,,,2026
 70,Virginia Tech Hokies,6-4,45.71,,42,-28,↓28,,,259
 71,Michigan Wolverines,5-5,45.59,,57,-14,↓14,,,130
-72,South Florida Bulls,6-4,45.14,,63,-9,↓9,,,58
-73,Army Black Knights,5-4,45.13,,74,1,↑1,,,349
+72,South Florida Bulls,6-4,45.16,,63,-9,↓9,,,58
+73,Army Black Knights,5-4,45.15,,74,1,↑1,,,349
 74,Tulsa Golden Hurricane,6-4,44.96,,80,6,↑6,,,202
 75,Cincinnati Bearcats,5-5,44.36,,59,-16,↓16,,,2132
 76,UNLV Rebels,6-4,44.32,,84,8,↑8,,,2439
@@ -80,7 +80,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 79,Mississippi State Bulldogs,4-6,44.11,,56,-23,↓23,,,344
 80,TCU Horned Frogs,5-5,43.73,,82,2,↑2,,,2628
 81,Stanford Cardinal,5-5,42.31,,92,11,↑11,,,24
-82,Miami (OH) RedHawks,6-4,41.39,,83,1,↑1,,,193
+82,Miami (OH) RedHawks,6-4,41.38,,83,1,↑1,,,193
 83,Maryland Terrapins,4-6,40.99,,89,6,↑6,,,120
 84,Colorado Buffaloes,4-6,40.81,,105,21,↑21,,,38
 85,UAB Blazers,6-4,40.68,,85,0,—,,,5
@@ -108,7 +108,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 107,San José State Spartans,5-6,30.4,,98,-9,↓9,,,23
 108,Massachusetts Minutemen,5-5,30.11,,103,-5,↓5,,,113
 109,Coastal Carolina Chanticleers,4-6,29.39,,114,5,↑5,,,324
-110,Navy Midshipmen,3-6,29.37,,109,-1,↓1,,,2426
+110,Navy Midshipmen,3-6,29.36,,109,-1,↓1,,,2426
 111,Arkansas State Red Wolves,4-6,28.91,,104,-7,↓7,,,2032
 112,Troy Trojans,4-6,27.8,,102,-10,↓10,,,2653
 113,Florida International Panthers,4-6,27.48,,108,-5,↓5,,,2229

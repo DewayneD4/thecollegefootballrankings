@@ -591,7 +591,7 @@
       "move_label": "\u21914",
       "move_dir": "up",
       "biggest_win": "@ #67 Iowa State Cyclones, 31-17 (Wk 4)",
-      "biggest_win_game_points": 42.44,
+      "biggest_win_game_points": 42.43,
       "biggest_win_detail": {
         "opponent": "Iowa State Cyclones",
         "opp_id": "66",
@@ -600,7 +600,7 @@
         "us": 31,
         "them": 17,
         "week": 4,
-        "game_points": 42.44,
+        "game_points": 42.43,
         "opp_model_rank": 67,
         "notes": "road win",
         "label": "@ #67 Iowa State Cyclones, 31-17 (Wk 4)"
@@ -618,7 +618,7 @@
       "move_label": "\u21939",
       "move_dir": "down",
       "biggest_win": "@ #13 USC Trojans, 41-27 (Wk 4)",
-      "biggest_win_game_points": 79.15,
+      "biggest_win_game_points": 79.14,
       "biggest_win_detail": {
         "opponent": "USC Trojans",
         "opp_id": "30",
@@ -627,7 +627,7 @@
         "us": 41,
         "them": 27,
         "week": 4,
-        "game_points": 79.15,
+        "game_points": 79.14,
         "opp_model_rank": 13,
         "notes": "road win; quality win; T25 #9 \u00d71.12",
         "label": "@ #13 USC Trojans, 41-27 (Wk 4)"
@@ -995,7 +995,7 @@
       "move_label": "\u21914",
       "move_dir": "up",
       "biggest_win": "@ #67 Iowa State Cyclones, 31-17 (Wk 4)",
-      "biggest_win_game_points": 42.44
+      "biggest_win_game_points": 42.43
     },
     {
       "rank": 23,
@@ -1009,7 +1009,7 @@
       "move_label": "\u21939",
       "move_dir": "down",
       "biggest_win": "@ #13 USC Trojans, 41-27 (Wk 4)",
-      "biggest_win_game_points": 79.15
+      "biggest_win_game_points": 79.14
     },
     {
       "rank": 24,
@@ -1184,7 +1184,7 @@
       "id": "2636",
       "team": "UTSA Roadrunners",
       "record": "5-1",
-      "score": 58.56,
+      "score": 58.57,
       "ap_rank": null,
       "prev_rank": 56,
       "move": 20,
@@ -2248,7 +2248,7 @@
       "id": "218",
       "team": "Temple Owls",
       "record": "2-4",
-      "score": 32.4,
+      "score": 32.41,
       "ap_rank": null,
       "prev_rank": 103,
       "move": -9,
@@ -2458,7 +2458,7 @@
       "id": "2572",
       "team": "Southern Miss Golden Eagles",
       "record": "1-4",
-      "score": 23.58,
+      "score": 23.59,
       "ap_rank": null,
       "prev_rank": 121,
       "move": -6,

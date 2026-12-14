@@ -2,7 +2,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 1,USC Trojans,3-0,90.36,12,1,0,—,"vs #60 San José State Spartans, 42-26 (Wk 1)",34.92,30
 2,UCLA Bruins,2-0,83.5,15,7,5,↑5,"@ #47 California Golden Bears, 45-24 (Wk 1)",52.83,26
 3,LSU Tigers,2-0,81.37,,13,10,↑10,"vs #65 Clemson Tigers, 51-10 (Wk 1)",35.6,99
-4,Duke Blue Devils,2-0,79.99,,33,29,↑29,"@ #48 Illinois Fighting Illini, 31-27 (Wk 2)",43.97,150
+4,Duke Blue Devils,2-0,79.99,,33,29,↑29,"@ #48 Illinois Fighting Illini, 31-27 (Wk 2)",43.98,150
 5,Alabama Crimson Tide,2-0,77.73,13,15,10,↑10,"@ #82 Kentucky Wildcats, 45-17 (Wk 2)",42.35,333
 6,Penn State Nittany Lions,2-0,76.88,,19,13,↑13,"vs #86 Marshall Thundering Herd, 45-0 (Wk 1)",30.12,213
 7,Notre Dame Fighting Irish,2-0,76.15,3,5,-2,↓2,"vs #80 Wisconsin Badgers (N), 41-13 (Wk 1)",36.31,87
@@ -11,11 +11,11 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 10,Texas A&M Aggies,2-0,74.78,,30,20,↑20,"vs #83 Arizona State Sun Devils, 48-20 (Wk 2)",31.72,245
 11,Michigan Wolverines,2-0,73.62,,37,26,↑26,"vs #52 Oklahoma Sooners, 17-10 (Wk 2)",35.09,130
 12,Auburn Tigers,2-0,73.61,23,14,2,↑2,"vs #71 Baylor Bears (N), 17-16 (Wk 1)",29.8,2
-13,Wake Forest Demon Deacons,2-0,73.4,4,27,14,↑14,"@ #70 Purdue Boilermakers, 38-36 (Wk 2)",35.41,154
-14,Miami Hurricanes,2-0,72.75,6,4,-10,↓10,"@ #66 Stanford Cardinal, 45-6 (Wk 1)",45.9,2390
+13,Wake Forest Demon Deacons,2-0,73.4,4,27,14,↑14,"@ #70 Purdue Boilermakers, 38-36 (Wk 2)",35.4,154
+14,Miami Hurricanes,2-0,72.74,6,4,-10,↓10,"@ #66 Stanford Cardinal, 45-6 (Wk 1)",45.9,2390
 15,Tulsa Golden Hurricane,2-0,72.55,,29,14,↑14,"vs #28 Oklahoma State Cowboys, 24-10 (Wk 1)",40.8,202
 16,Maryland Terrapins,2-0,71.39,,49,33,↑33,"@ #76 UConn Huskies, 38-14 (Wk 2)",43.78,120
-17,South Florida Bulls,2-0,70.96,,44,27,↑27,"vs #75 Florida International Panthers, 19-9 (Wk 1)",28.25,58
+17,South Florida Bulls,2-0,70.97,,44,27,↑27,"vs #75 Florida International Panthers, 19-9 (Wk 1)",28.25,58
 18,Ole Miss Rebels,2-0,70.72,24,11,-7,↓7,"vs #67 Louisville Cardinals (N), 41-38 (Wk 1)",31.22,145
 19,Pittsburgh Panthers,2-0,70.47,,41,22,↑22,"vs #68 UCF Knights, 12-7 (Wk 2)",28.22,221
 20,Indiana Hoosiers,2-0,69.8,8,12,-8,↓8,"vs #61 North Texas Mean Green, 52-16 (Wk 1)",36.99,84
@@ -40,27 +40,27 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 39,Georgia State Panthers,2-0,60.09,,68,29,↑29,,,2247
 40,Ohio State Buckeyes,1-1,60.01,22,23,-17,↓17,,,194
 41,South Carolina Gamecocks,2-0,59.26,,40,-1,↓1,,,2579
-42,Vanderbilt Commodores,2-0,58.99,,75,33,↑33,,,238
+42,Vanderbilt Commodores,2-0,58.98,,75,33,↑33,,,238
 43,Washington Huskies,2-0,58.73,19,24,-19,↓19,,,264
 44,West Virginia Mountaineers,2-0,58.61,,34,-10,↓10,,,277
 45,Georgia Bulldogs,2-0,58.49,1,47,2,↑2,,,61
-46,Texas Tech Red Raiders,2-0,58.32,9,69,23,↑23,,,2641
+46,Texas Tech Red Raiders,2-0,58.31,9,69,23,↑23,,,2641
 47,California Golden Bears,1-1,57.1,,115,68,↑68,,,25
 48,Illinois Fighting Illini,1-1,56.84,,18,-30,↓30,,,356
 49,Houston Cougars,2-0,56.76,16,31,-18,↓18,,,248
 50,Kansas State Wildcats,2-0,56.73,,52,2,↑2,,,2306
 51,Colorado Buffaloes,2-0,56.26,,10,-41,↓41,,,38
 52,Oklahoma Sooners,1-1,56.14,17,25,-27,↓27,,,201
-53,James Madison Dukes,2-0,56.12,,43,-10,↓10,,,256
+53,James Madison Dukes,2-0,56.13,,43,-10,↓10,,,256
 54,New Mexico Lobos,2-0,54.96,25,39,-15,↓15,,,167
 55,App State Mountaineers,2-0,54.86,,66,11,↑11,,,2026
 56,Massachusetts Minutemen,2-0,54.32,,9,-47,↓47,,,113
 57,Colorado State Rams,2-0,53.89,,38,-19,↓19,,,36
-58,UTSA Roadrunners,2-0,53.05,,82,24,↑24,,,2636
+58,UTSA Roadrunners,2-0,53.05,,81,23,↑23,,,2636
 59,Florida State Seminoles,1-1,51.96,,45,-14,↓14,,,52
 60,San José State Spartans,2-1,51.81,,6,-54,↓54,,,23
 61,North Texas Mean Green,1-1,50.66,,119,58,↑58,,,249
-62,Boston College Eagles,1-1,49.79,,103,41,↑41,,,103
+62,Boston College Eagles,1-1,49.8,,103,41,↑41,,,103
 63,Troy Trojans,2-0,49.17,,46,-17,↓17,,,2653
 64,Tulane Green Wave,1-1,48.95,,106,42,↑42,,,2655
 65,Clemson Tigers,1-1,48.84,,120,55,↑55,,,228
@@ -70,7 +70,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 69,Northwestern Wildcats,1-0,46.59,,71,2,↑2,,,77
 70,Purdue Boilermakers,1-1,46.22,,67,-3,↓3,,,2509
 71,Baylor Bears,1-1,46.22,,91,20,↑20,,,239
-72,Florida Atlantic Owls,1-1,45.61,,128,56,↑56,,,2226
+72,Florida Atlantic Owls,1-1,45.6,,128,56,↑56,,,2226
 73,NC State Wolfpack,1-1,45.18,,110,37,↑37,,,152
 74,Iowa State Cyclones,1-1,45.1,,73,-1,↓1,,,66
 75,Florida International Panthers,1-1,45.07,,111,36,↑36,,,2229
@@ -79,7 +79,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 78,Minnesota Golden Gophers,1-1,44.51,,55,-23,↓23,,,135
 79,Fresno State Bulldogs,1-1,44.13,,116,37,↑37,,,278
 80,Wisconsin Badgers,1-1,43.92,,105,25,↑25,,,275
-81,Army Black Knights,1-1,43.79,,62,-19,↓19,,,349
+81,Army Black Knights,1-1,43.81,,62,-19,↓19,,,349
 82,Kentucky Wildcats,1-1,43.52,,65,-17,↓17,,,96
 83,Arizona State Sun Devils,1-1,43.49,,59,-24,↓24,,,9
 84,Syracuse Orange,1-1,43.44,,57,-27,↓27,,,183
@@ -100,10 +100,10 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 99,Arkansas State Red Wolves,1-1,40.17,,93,-6,↓6,,,2032
 100,UNLV Rebels,1-2,39.82,,48,-52,↓52,,,2439
 101,Old Dominion Monarchs,1-1,39.72,,86,-15,↓15,,,295
-102,Liberty Flames,1-1,39.64,,104,2,↑2,,,2335
+102,Liberty Flames,1-1,39.65,,104,2,↑2,,,2335
 103,Delaware Blue Hens,1-1,39.21,,85,-18,↓18,,,48
 104,South Alabama Jaguars,1-1,38.84,,84,-20,↓20,,,6
-105,Navy Midshipmen,1-1,38.2,,81,-24,↓24,,,2426
+105,Navy Midshipmen,1-1,38.19,,82,-23,↓23,,,2426
 106,Southern Miss Golden Eagles,1-1,38.02,,70,-36,↓36,,,2572
 107,Akron Zips,1-1,37.88,,118,11,↑11,,,2006
 108,Georgia Southern Eagles,1-1,37.61,,76,-32,↓32,,,290
@@ -130,7 +130,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 129,Washington State Cougars,0-2,28.62,,114,-15,↓15,,,265
 130,New Mexico State Aggies,1-2,26.91,,98,-32,↓32,,,166
 131,Sacramento State Hornets,1-2,25.42,,109,-22,↓22,,,16
-132,Texas State Bobcats,0-2,25.26,,132,0,—,,,326
+132,Texas State Bobcats,0-2,25.25,,132,0,—,,,326
 133,Charlotte 49ers,0-2,25.17,,135,2,↑2,,,2429
 134,UL Monroe Warhawks,0-2,24.73,,129,-5,↓5,,,2433
 135,Utah State Aggies,0-2,24.59,,137,2,↑2,,,328

@@ -37,16 +37,16 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 36,Michigan Wolverines,6-5,59.07,,71,35,↑35,,,130
 37,Air Force Falcons,9-2,58.95,,35,-2,↓2,,,2005
 38,Oklahoma State Cowboys,7-4,58.64,,41,3,↑3,,,197
-39,UTSA Roadrunners,9-2,57.99,,36,-3,↓3,,,2636
+39,UTSA Roadrunners,9-2,57.98,,36,-3,↓3,,,2636
 40,Duke Blue Devils,7-4,56.43,,29,-11,↓11,,,150
-41,James Madison Dukes,8-3,56.3,,39,-2,↓2,,,256
+41,James Madison Dukes,8-3,56.31,,39,-2,↓2,,,256
 42,Toledo Rockets,9-2,56.14,,44,2,↑2,,,2649
 43,Nebraska Cornhuskers,7-4,55.42,,62,19,↑19,,,158
 44,SMU Mustangs,7-4,55.34,,43,-1,↓1,,,2567
 45,Minnesota Golden Gophers,6-5,54.87,,61,16,↑16,,,135
 46,Memphis Tigers,8-3,54.22,,34,-12,↓12,,,235
 47,Baylor Bears,6-5,53.1,,45,-2,↓2,,,239
-48,Pittsburgh Panthers,6-5,52.1,,37,-11,↓11,,,221
+48,Pittsburgh Panthers,6-5,52.09,,37,-11,↓11,,,221
 49,Illinois Fighting Illini,6-5,51.08,,40,-9,↓9,,,356
 50,Texas State Bobcats,7-4,51.02,,68,18,↑18,,,326
 51,Western Michigan Broncos,8-3,50.82,,58,7,↑7,,,2711
@@ -55,7 +55,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 54,Penn State Nittany Lions,6-5,49.14,,53,-1,↓1,,,213
 55,Arizona State Sun Devils,6-5,49.14,,55,0,—,,,9
 56,UCF Knights,6-5,49.13,,60,4,↑4,,,2116
-57,Cincinnati Bearcats,6-5,49.09,,75,18,↑18,,,2132
+57,Cincinnati Bearcats,6-5,49.1,,75,18,↑18,,,2132
 58,Louisiana Ragin' Cajuns,8-3,48.89,,63,5,↑5,,,309
 59,Tulsa Golden Hurricane,7-4,48.48,,74,15,↑15,,,202
 60,Virginia Cavaliers,6-5,48.44,,49,-11,↓11,,,258
@@ -102,7 +102,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 101,Michigan State Spartans,3-8,32.24,,100,-1,↓1,,,127
 102,Kansas State Wildcats,4-7,31.86,,102,0,—,,,2306
 103,Kansas Jayhawks,4-7,31.85,,103,0,—,,,2305
-104,Navy Midshipmen,4-6,31.82,,110,6,↑6,,,2426
+104,Navy Midshipmen,4-6,31.81,,110,6,↑6,,,2426
 105,Kennesaw State Owls,5-6,31.76,,116,11,↑11,,,338
 106,Purdue Boilermakers,3-8,30.67,,99,-7,↓7,,,2509
 107,Central Michigan Chippewas,5-6,29.44,,101,-6,↓6,,,2117

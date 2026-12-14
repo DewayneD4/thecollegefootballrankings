@@ -52,7 +52,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 51,Stanford Cardinal,7-5,50.08,,53,2,↑2,,,24
 52,SMU Mustangs,7-5,50.07,,54,2,↑2,,,2567
 53,Miami (OH) RedHawks,8-4,49.93,,55,2,↑2,,,193
-54,Buffalo Bulls,9-4,48.6,,40,-14,↓14,,,2084
+54,Buffalo Bulls,9-4,48.59,,40,-14,↓14,,,2084
 55,Florida Atlantic Owls,8-4,48.35,,60,5,↑5,,,2226
 56,UNLV Rebels,8-4,48.19,,61,5,↑5,,,2439
 57,Virginia Cavaliers,7-5,47.92,,57,0,—,,,258
@@ -62,7 +62,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 61,UConn Huskies,7-5,47.17,,59,-2,↓2,,,41
 62,Arizona State Sun Devils,6-6,47.0,,62,0,—,,,9
 63,Pittsburgh Panthers,6-6,46.14,,63,0,—,,,221
-64,North Texas Mean Green,8-5,45.77,,43,-21,↓21,,,249
+64,North Texas Mean Green,8-5,45.76,,43,-21,↓21,,,249
 65,UCF Knights,6-6,45.76,,64,-1,↓1,,,2116
 66,Iowa State Cyclones,6-6,45.75,,65,-1,↓1,,,66
 67,Cincinnati Bearcats,6-6,45.74,,66,-1,↓1,,,2132
@@ -70,8 +70,8 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 69,Oregon State Beavers,7-5,43.86,,69,0,—,,,204
 70,Texas A&M Aggies,4-8,43.38,,70,0,—,,,245
 71,App State Mountaineers,7-5,43.04,,71,0,—,,,2026
-72,East Carolina Pirates,7-5,42.93,,72,0,—,,,151
-73,South Florida Bulls,7-5,42.92,,73,0,—,,,58
+72,East Carolina Pirates,7-5,42.92,,72,0,—,,,151
+73,South Florida Bulls,7-5,42.91,,73,0,—,,,58
 74,Western Michigan Broncos,8-4,42.87,,79,5,↑5,,,2711
 75,Marshall Thundering Herd,7-5,42.69,,74,-1,↓1,,,276
 76,Mississippi State Bulldogs,5-7,41.19,,75,-1,↓1,,,344
@@ -93,21 +93,21 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 92,Michigan State Spartans,4-8,35.92,,93,1,↑1,,,127
 93,Maryland Terrapins,4-8,35.49,,94,1,↑1,,,120
 94,Colorado Buffaloes,5-7,35.21,,95,1,↑1,,,38
-95,UAB Blazers,6-6,34.7,,96,1,↑1,,,5
-96,Navy Midshipmen,5-6,34.25,,97,1,↑1,,,2426
+95,UAB Blazers,6-6,34.71,,96,1,↑1,,,5
+96,Navy Midshipmen,5-6,34.24,,97,1,↑1,,,2426
 97,San Diego State Aztecs,6-7,33.49,,85,-12,↓12,,,21
 98,Fresno State Bulldogs,6-6,33.1,,99,1,↑1,,,278
 99,NC State Wolfpack,5-7,32.58,,98,-1,↓1,,,152
 100,Delaware Blue Hens,6-6,31.77,,102,2,↑2,,,48
-101,Tulane Green Wave,6-6,31.42,,100,-1,↓1,,,2655
+101,Tulane Green Wave,6-6,31.43,,100,-1,↓1,,,2655
 102,Central Michigan Chippewas,6-6,31.27,,101,-1,↓1,,,2117
 103,Nevada Wolf Pack,5-7,31.2,,105,2,↑2,,,2440
 104,Massachusetts Minutemen,6-6,31.18,,103,-1,↓1,,,113
 105,Arkansas State Red Wolves,5-7,30.88,,104,-1,↓1,,,2032
 106,Purdue Boilermakers,3-9,28.54,,107,1,↑1,,,2509
 107,Utah State Aggies,5-7,28.46,,106,-1,↓1,,,328
-108,Kansas State Wildcats,4-8,27.79,,108,0,—,,,2306
-109,Kansas Jayhawks,4-8,27.78,,109,0,—,,,2305
+108,Kansas State Wildcats,4-8,27.78,,108,0,—,,,2306
+109,Kansas Jayhawks,4-8,27.77,,109,0,—,,,2305
 110,Georgia State Panthers,5-7,27.03,,110,0,—,,,2247
 111,Florida International Panthers,5-7,24.17,,111,0,—,,,2229
 112,San José State Spartans,5-8,23.91,,112,0,—,,,23

@@ -1,26 +1,26 @@
 rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win_game_points,id
-1,Georgia Bulldogs,12-1,108.48,1,1,0,—,"vs #5 Texas Longhorns (N), 34-17 (Wk 14)",80.83,61
-2,Utah Utes,13-0,96.81,2,4,2,↑2,"vs #11 Texas Tech Red Raiders (N), 34-33 (Wk 14)",64.12,254
-3,Notre Dame Fighting Irish,11-1,90.35,3,3,0,—,"vs #9 Miami Hurricanes, 31-24 (Wk 10)",66.95,87
-4,Wake Forest Demon Deacons,12-1,88.77,4,9,5,↑5,"vs #9 Miami Hurricanes (N), 34-31 (Wk 14)",67.99,154
-5,Texas Longhorns,10-3,88.26,5,2,-3,↓3,"@ #6 Tennessee Volunteers, 20-17 (Wk 4)",74.03,251
-6,Tennessee Volunteers,10-2,84.74,7,5,-1,↓1,"vs #15 Alabama Crimson Tide, 26-10 (Wk 7)",68.82,2633
-7,Indiana Hoosiers,11-2,83.94,8,10,3,↑3,"vs #10 USC Trojans, 27-13 (Wk 11)",68.58,84
-8,Oklahoma Sooners,8-4,79.92,17,7,-1,↓1,"vs #5 Texas Longhorns (N), 27-24 (Wk 6)",71.2,201
-9,Miami Hurricanes,11-2,79.01,6,6,-3,↓3,"@ #4 Wake Forest Demon Deacons, 33-20 (Wk 3)",81.99,2390
-10,USC Trojans,9-3,78.25,12,11,1,↑1,"@ #16 UCLA Bruins, 45-10 (Wk 13)",78.87,30
-11,Texas Tech Red Raiders,11-2,77.4,9,8,-3,↓3,"vs #24 Houston Cougars, 28-26 (Wk 3)",52.87,2641
-12,Iowa Hawkeyes,10-2,76.48,11,13,1,↑1,"@ #18 Washington Huskies, 41-24 (Wk 6)",68.02,2294
-13,Florida Gators,8-4,75.48,18,14,1,↑1,"@ #5 Texas Longhorns, 27-24 (Wk 7)",76.61,57
-14,BYU Cougars,10-2,74.96,10,15,1,↑1,"vs #3 Notre Dame Fighting Irish, 28-24 (Wk 7)",67.91,252
-15,Alabama Crimson Tide,9-3,74.5,13,16,1,↑1,"@ #20 Kentucky Wildcats, 45-17 (Wk 2)",73.34,333
-16,UCLA Bruins,10-3,74.38,15,12,-4,↓4,"@ #19 Oregon Ducks, 17-15 (Wk 6)",66.72,26
-17,Ole Miss Rebels,8-4,73.67,24,17,0,—,"vs #23 Auburn Tigers, 45-15 (Wk 9)",64.86,145
-18,Washington Huskies,8-4,71.79,19,19,1,↑1,"vs #7 Indiana Hoosiers, 27-24 (Wk 12)",63.92,264
-19,Oregon Ducks,8-4,71.78,20,20,1,↑1,"@ #10 USC Trojans, 41-27 (Wk 4)",79.14,2483
-20,Kentucky Wildcats,8-4,70.77,,18,-2,↓2,"@ #8 Oklahoma Sooners, 21-13 (Wk 7)",72.04,96
-21,New Mexico Lobos,11-2,68.31,25,25,4,↑4,"vs #34 North Dakota State Bison, 21-16 (Wk 8)",36.73,167
-22,Ohio State Buckeyes,8-4,67.98,22,21,-1,↓1,"@ #7 Indiana Hoosiers, 19-15 (Wk 7)",73.64,194
-23,Auburn Tigers,8-4,67.45,23,22,-1,↓1,"@ #1 Georgia Bulldogs, 27-24 (Wk 7)",79.29,2
-24,Houston Cougars,9-3,67.42,16,24,0,—,"vs #36 Oklahoma State Cowboys, 35-32 (Wk 7)",36.18,248
-25,Boise State Broncos,11-2,63.93,21,28,3,↑3,"vs #45 Memphis Tigers, 38-20 (Wk 2)",38.68,68
+1,Georgia Bulldogs,12-1,108.57,1,1,0,—,"vs #5 Texas Longhorns (N), 34-17 (Wk 14)",80.84,61
+2,Utah Utes,13-0,96.82,2,2,0,—,"vs #11 Texas Tech Red Raiders (N), 34-33 (Wk 14)",64.52,254
+3,Notre Dame Fighting Irish,11-1,90.25,3,3,0,—,"vs #9 Miami Hurricanes, 31-24 (Wk 10)",66.94,87
+4,Wake Forest Demon Deacons,12-1,88.74,4,4,0,—,"vs #9 Miami Hurricanes (N), 34-31 (Wk 14)",67.98,154
+5,Texas Longhorns,10-3,88.29,5,5,0,—,"@ #6 Tennessee Volunteers, 20-17 (Wk 4)",74.05,251
+6,Tennessee Volunteers,10-2,84.82,7,6,0,—,"vs #15 Alabama Crimson Tide, 26-10 (Wk 7)",69.3,2633
+7,Indiana Hoosiers,11-2,83.85,8,7,0,—,"vs #10 USC Trojans, 27-13 (Wk 11)",67.66,84
+8,Oklahoma Sooners,8-4,79.95,17,8,0,—,"vs #5 Texas Longhorns (N), 27-24 (Wk 6)",71.21,201
+9,Miami Hurricanes,11-2,78.97,6,9,0,—,"@ #4 Wake Forest Demon Deacons, 33-20 (Wk 3)",81.98,2390
+10,USC Trojans,9-3,78.19,12,10,0,—,"@ #16 UCLA Bruins, 45-10 (Wk 13)",78.84,30
+11,Texas Tech Red Raiders,11-2,77.39,9,11,0,—,"vs #24 Houston Cougars, 28-26 (Wk 3)",52.86,2641
+12,Iowa Hawkeyes,10-2,76.4,11,12,0,—,"@ #18 Washington Huskies, 41-24 (Wk 6)",67.32,2294
+13,Florida Gators,8-4,75.52,18,13,0,—,"@ #5 Texas Longhorns, 27-24 (Wk 7)",76.62,57
+14,BYU Cougars,10-2,74.94,10,14,0,—,"vs #3 Notre Dame Fighting Irish, 28-24 (Wk 7)",67.87,252
+15,Alabama Crimson Tide,9-3,74.57,13,15,0,—,"@ #20 Kentucky Wildcats, 45-17 (Wk 2)",73.37,333
+16,UCLA Bruins,10-3,74.33,15,16,0,—,"@ #19 Oregon Ducks, 17-15 (Wk 6)",66.67,26
+17,Ole Miss Rebels,8-4,73.68,24,17,0,—,"vs #23 Auburn Tigers, 45-15 (Wk 9)",64.89,145
+18,Washington Huskies,8-4,71.66,19,18,0,—,"vs #7 Indiana Hoosiers, 27-24 (Wk 12)",63.87,264
+19,Oregon Ducks,8-4,71.65,20,19,0,—,"@ #10 USC Trojans, 41-27 (Wk 4)",78.1,2483
+20,Kentucky Wildcats,8-4,70.79,,20,0,—,"@ #8 Oklahoma Sooners, 21-13 (Wk 7)",72.05,96
+21,New Mexico Lobos,11-2,68.31,25,21,0,—,"vs #34 North Dakota State Bison, 21-16 (Wk 8)",36.72,167
+22,Ohio State Buckeyes,8-4,67.92,22,22,0,—,"@ #7 Indiana Hoosiers, 19-15 (Wk 7)",73.61,194
+23,Auburn Tigers,8-4,67.49,23,23,0,—,"@ #1 Georgia Bulldogs, 27-24 (Wk 7)",79.3,2
+24,Houston Cougars,9-3,67.4,16,24,0,—,"vs #36 Oklahoma State Cowboys, 35-32 (Wk 7)",36.16,248
+25,Boise State Broncos,11-2,63.98,21,25,0,—,"vs #44 Memphis Tigers, 38-20 (Wk 2)",38.84,68

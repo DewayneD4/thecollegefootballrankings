@@ -20,8 +20,8 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 19,Boise State Broncos,5-1,70.17,21,29,10,↑10,"vs #34 Memphis Tigers, 38-20 (Wk 2)",41.55,68
 20,Tennessee Volunteers,5-1,69.39,7,21,1,↑1,"vs #38 Auburn Tigers, 24-14 (Wk 5)",38.07,2633
 21,James Madison Dukes,6-0,69.11,,25,4,↑4,"vs #37 Liberty Flames, 20-13 (Wk 1)",35.02,256
-22,Utah Utes,5-0,68.26,2,26,4,↑4,"@ #67 Iowa State Cyclones, 31-17 (Wk 4)",42.44,254
-23,Oregon Ducks,3-2,68.25,20,14,-9,↓9,"@ #13 USC Trojans, 41-27 (Wk 4)",79.15,2483
+22,Utah Utes,5-0,68.26,2,26,4,↑4,"@ #67 Iowa State Cyclones, 31-17 (Wk 4)",42.43,254
+23,Oregon Ducks,3-2,68.25,20,14,-9,↓9,"@ #13 USC Trojans, 41-27 (Wk 4)",79.14,2483
 24,Florida Gators,4-2,67.13,18,10,-14,↓14,"vs #15 Ole Miss Rebels, 52-28 (Wk 4)",66.21,57
 25,Pittsburgh Panthers,5-1,66.97,,9,-16,↓16,"@ #49 Virginia Tech Hokies, 35-33 (Wk 5)",52.91,221
 26,Iowa Hawkeyes,5-1,66.77,11,33,7,↑7,,,2294
@@ -34,7 +34,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 33,North Dakota State Bison,5-1,60.94,,27,-6,↓6,,,2449
 34,Memphis Tigers,5-1,60.89,,42,8,↑8,,,235
 35,Baylor Bears,4-1,60.63,,32,-3,↓3,,,239
-36,UTSA Roadrunners,5-1,58.56,,56,20,↑20,,,2636
+36,UTSA Roadrunners,5-1,58.57,,56,20,↑20,,,2636
 37,Liberty Flames,5-1,57.61,,43,6,↑6,,,2335
 38,Auburn Tigers,3-2,57.49,23,36,-2,↓2,,,2
 39,South Carolina Gamecocks,3-3,57.44,,80,41,↑41,,,2579
@@ -110,7 +110,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 109,Texas State Bobcats,2-3,35.23,,108,-1,↓1,,,326
 110,Stanford Cardinal,2-4,35.09,,89,-21,↓21,,,24
 111,Delaware Blue Hens,2-3,32.79,,112,1,↑1,,,48
-112,Temple Owls,2-4,32.4,,103,-9,↓9,,,218
+112,Temple Owls,2-4,32.41,,103,-9,↓9,,,218
 113,Middle Tennessee Blue Raiders,2-3,31.7,,110,-3,↓3,,,2393
 114,Nevada Wolf Pack,2-3,31.69,,124,10,↑10,,,2440
 115,Utah State Aggies,2-4,31.67,,120,5,↑5,,,328
@@ -125,7 +125,7 @@ rank,team,record,score,ap_rank,prev_rank,move,move_label,biggest_win,biggest_win
 124,Western Kentucky Hilltoppers,2-4,25.91,,134,10,↑10,,,98
 125,Kennesaw State Owls,1-4,24.5,,119,-6,↓6,,,338
 126,Kent State Golden Flashes,2-4,23.86,,122,-4,↓4,,,2309
-127,Southern Miss Golden Eagles,1-4,23.58,,121,-6,↓6,,,2572
+127,Southern Miss Golden Eagles,1-4,23.59,,121,-6,↓6,,,2572
 128,Hawai'i Rainbow Warriors,1-5,20.86,,125,-3,↓3,,,62
 129,Missouri State Bears,1-4,20.45,,123,-6,↓6,,,2623
 130,Washington State Cougars,1-5,20.3,,128,-2,↓2,,,265

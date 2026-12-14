@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "latest_week": 14,
-  "label": "2026 Week 14",
+  "latest_week": 15,
+  "label": "2026 Week 15",
   "ap_week": 15,
-  "n_games": 901,
+  "n_games": 902,
   "overlap_top25": 24,
   "spearman_ap25": 0.8446153846153847,
   "model_1": "Georgia Bulldogs",
@@ -159,7 +159,17 @@
       "ap_1": "Georgia",
       "ap_week": 15,
       "n_games": 901
+    },
+    {
+      "week": 15,
+      "label": "2026 Week 15",
+      "overlap_top25": 24,
+      "spearman_ap25": 0.8446153846153847,
+      "model_1": "Georgia Bulldogs",
+      "ap_1": "Georgia",
+      "ap_week": 15,
+      "n_games": 902
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }
