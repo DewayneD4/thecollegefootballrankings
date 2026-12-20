@@ -54,7 +54,7 @@
       "week": 4,
       "label": "2026 Week 4",
       "overlap_top25": 16,
-      "spearman_ap25": 0.3715384615384616,
+      "spearman_ap25": 0.3646153846153847,
       "model_1": "Texas Longhorns",
       "ap_1": "Georgia",
       "ap_week": 15,
@@ -104,7 +104,7 @@
       "week": 9,
       "label": "2026 Week 9",
       "overlap_top25": 20,
-      "spearman_ap25": 0.586923076923077,
+      "spearman_ap25": 0.6053846153846154,
       "model_1": "Georgia Bulldogs",
       "ap_1": "Georgia",
       "ap_week": 15,
@@ -124,7 +124,7 @@
       "week": 11,
       "label": "2026 Week 11",
       "overlap_top25": 21,
-      "spearman_ap25": 0.726153846153846,
+      "spearman_ap25": 0.7353846153846154,
       "model_1": "Georgia Bulldogs",
       "ap_1": "Georgia",
       "ap_week": 15,
@@ -171,5 +171,5 @@
       "n_games": 902
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-20"
 }
